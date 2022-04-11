@@ -2,9 +2,9 @@
 
 ## Functional Areas - Merged
 
-* Scheduled Updates with Upload New Features
-* Support "Ordered Anchor Points" for Military Dictionaries.
-* Apply Edits on ServiceGeodatabase (Not ServiceFeatureTable).
+* Scheduled Updates with Upload New Features - Ciara/Luke.
+* Support "Ordered Anchor Points" for Military Dictionaries - Kerry Robinson.
+* Apply Edits on ServiceGeodatabase (Not ServiceFeatureTable) - Luke/Thad.
 
 ## Qt Snippets
 
